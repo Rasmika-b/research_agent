@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+*.env
+
+# Logs (keep structure, ignore content)
+backend/logs/results.json
+eval/eval_results.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# TypeScript cache
+*.tsbuildinfo
