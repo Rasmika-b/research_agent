@@ -130,6 +130,7 @@ Visit **http://localhost:5173** in your browser.
 2. Wait 30-60 seconds for the agent to search and summarize
 3. View the report with overview, key points, sources, and timing stats
 4. Run multiple topics to build up your log file
+5. [See screenshots and results](results.md)
 
 ---
 
